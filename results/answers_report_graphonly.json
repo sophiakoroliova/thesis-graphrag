@@ -3,37 +3,37 @@
     "baseline_text",
     "ontology_norm_text"
   ],
-  "questions": 50,
+  "questions": 70,
   "overall": {
     "judge_score": {
-      "baseline_text": 2.7,
-      "ontology_norm_text": 2.76,
+      "baseline_text": 2.271,
+      "ontology_norm_text": 2.486,
       "wilcoxon": {
-        "n": 18,
-        "w_plus": 94.0,
-        "w_minus": 77.0,
-        "z": 0.384,
-        "p": 0.7291,
-        "r": 0.09,
+        "n": 23,
+        "w_plus": 171.5,
+        "w_minus": 104.5,
+        "z": 1.071,
+        "p": 0.2998,
+        "r": 0.223,
         "method": "exact"
       }
     },
     "fc_recall": {
-      "baseline_text": 0.263,
-      "ontology_norm_text": 0.343,
+      "baseline_text": 0.202,
+      "ontology_norm_text": 0.274,
       "wilcoxon": {
-        "n": 23,
-        "w_plus": 180.5,
-        "w_minus": 95.5,
-        "z": 1.296,
-        "p": 0.2018,
-        "r": 0.27,
-        "method": "exact"
+        "n": 28,
+        "w_plus": 270.0,
+        "w_minus": 136.0,
+        "z": 1.529,
+        "p": 0.1262,
+        "r": 0.289,
+        "method": "normal approximation"
       }
     },
     "fc_contradicted": {
       "baseline_text": 0.0,
-      "ontology_norm_text": 0.003,
+      "ontology_norm_text": 0.002,
       "wilcoxon": {
         "n": 1,
         "w_plus": 1.0,
@@ -45,28 +45,28 @@
       }
     },
     "fc_precision": {
-      "baseline_text": 0.301,
-      "ontology_norm_text": 0.274,
+      "baseline_text": 0.218,
+      "ontology_norm_text": 0.219,
       "wilcoxon": {
-        "n": 30,
-        "w_plus": 207.5,
-        "w_minus": 257.5,
-        "z": -0.515,
-        "p": 0.6069,
-        "r": -0.094,
+        "n": 35,
+        "w_plus": 320.5,
+        "w_minus": 309.5,
+        "z": 0.09,
+        "p": 0.9282,
+        "r": 0.015,
         "method": "normal approximation"
       }
     },
     "fc_f1": {
-      "baseline_text": 0.254,
-      "ontology_norm_text": 0.267,
+      "baseline_text": 0.187,
+      "ontology_norm_text": 0.216,
       "wilcoxon": {
-        "n": 29,
-        "w_plus": 238.0,
-        "w_minus": 197.0,
-        "z": 0.443,
-        "p": 0.6575,
-        "r": 0.082,
+        "n": 34,
+        "w_plus": 351.0,
+        "w_minus": 244.0,
+        "z": 0.915,
+        "p": 0.3603,
+        "r": 0.157,
         "method": "normal approximation"
       }
     }
@@ -209,30 +209,30 @@
       }
     },
     "prerequisite": {
-      "n": 10,
+      "n": 30,
       "judge_score": {
-        "baseline_text": 1.4,
-        "ontology_norm_text": 3,
+        "baseline_text": 1.267,
+        "ontology_norm_text": 2.2,
         "wilcoxon": {
-          "n": 4,
-          "w_plus": 10.0,
-          "w_minus": 0,
-          "z": 2.0,
-          "p": 0.125,
-          "r": 1.0,
+          "n": 9,
+          "w_plus": 40.0,
+          "w_minus": 5.0,
+          "z": 2.333,
+          "p": 0.0391,
+          "r": 0.778,
           "method": "exact"
         }
       },
       "fc_recall": {
-        "baseline_text": 0.08,
-        "ontology_norm_text": 0.404,
+        "baseline_text": 0.06,
+        "ontology_norm_text": 0.203,
         "wilcoxon": {
-          "n": 4,
-          "w_plus": 10.0,
-          "w_minus": 0,
-          "z": 1.841,
-          "p": 0.125,
-          "r": 0.921,
+          "n": 9,
+          "w_plus": 37.0,
+          "w_minus": 8.0,
+          "z": 1.724,
+          "p": 0.0977,
+          "r": 0.575,
           "method": "exact"
         }
       },
@@ -250,28 +250,28 @@
         }
       },
       "fc_precision": {
-        "baseline_text": 0.033,
-        "ontology_norm_text": 0.092,
+        "baseline_text": 0.019,
+        "ontology_norm_text": 0.085,
         "wilcoxon": {
-          "n": 5,
-          "w_plus": 14.0,
-          "w_minus": 1.0,
-          "z": 1.761,
-          "p": 0.125,
-          "r": 0.788,
+          "n": 10,
+          "w_plus": 47.0,
+          "w_minus": 8.0,
+          "z": 1.99,
+          "p": 0.0469,
+          "r": 0.629,
           "method": "exact"
         }
       },
       "fc_f1": {
-        "baseline_text": 0.047,
-        "ontology_norm_text": 0.147,
+        "baseline_text": 0.028,
+        "ontology_norm_text": 0.108,
         "wilcoxon": {
-          "n": 5,
-          "w_plus": 14.0,
-          "w_minus": 1.0,
-          "z": 1.761,
-          "p": 0.125,
-          "r": 0.788,
+          "n": 10,
+          "w_plus": 47.0,
+          "w_minus": 8.0,
+          "z": 1.989,
+          "p": 0.0449,
+          "r": 0.629,
           "method": "exact"
         }
       }
@@ -347,11 +347,11 @@
   },
   "latency": {
     "baseline_text": {
-      "questions": 50,
+      "questions": 70,
       "runs_excluded_retries": 0,
-      "median_s": 1.9,
+      "median_s": 1.94,
       "p90_s": 2.29,
-      "mean_input_tokens_per_query": 14124,
+      "mean_input_tokens_per_query": 14215,
       "per_question_median_s": {
         "D01": 1.94,
         "D02": 2.09,
@@ -402,15 +402,35 @@
         "C07": 2.21,
         "C08": 1.73,
         "C09": 1.86,
-        "C10": 2.29
+        "C10": 2.29,
+        "P11": 2.5,
+        "P12": 1.94,
+        "P13": 2.15,
+        "P14": 1.95,
+        "P15": 2.25,
+        "P16": 2.04,
+        "P17": 1.84,
+        "P18": 2.5,
+        "P19": 2.0,
+        "P20": 2.12,
+        "P21": 1.76,
+        "P22": 1.96,
+        "P23": 1.92,
+        "P24": 2.04,
+        "P25": 1.94,
+        "P26": 1.94,
+        "P27": 2.04,
+        "P28": 2.06,
+        "P29": 2.24,
+        "P30": 1.94
       }
     },
     "ontology_norm_text": {
-      "questions": 50,
+      "questions": 70,
       "runs_excluded_retries": 0,
-      "median_s": 1.95,
+      "median_s": 2.01,
       "p90_s": 2.49,
-      "mean_input_tokens_per_query": 15052,
+      "mean_input_tokens_per_query": 15073,
       "per_question_median_s": {
         "D01": 1.68,
         "D02": 1.96,
@@ -461,16 +481,36 @@
         "C07": 2.39,
         "C08": 1.64,
         "C09": 1.72,
-        "C10": 2.19
+        "C10": 2.19,
+        "P11": 3.06,
+        "P12": 2.4,
+        "P13": 2.09,
+        "P14": 1.94,
+        "P15": 2.46,
+        "P16": 1.84,
+        "P17": 2.04,
+        "P18": 1.84,
+        "P19": 1.84,
+        "P20": 2.04,
+        "P21": 2.04,
+        "P22": 2.46,
+        "P23": 2.02,
+        "P24": 2.79,
+        "P25": 2.15,
+        "P26": 2.15,
+        "P27": 2.15,
+        "P28": 1.94,
+        "P29": 2.07,
+        "P30": 1.91
       }
     },
     "wilcoxon": {
-      "n": 50,
-      "w_plus": 722.5,
-      "w_minus": 552.5,
-      "z": 0.821,
-      "p": 0.4119,
-      "r": 0.116,
+      "n": 70,
+      "w_plus": 1502.5,
+      "w_minus": 982.5,
+      "z": 1.522,
+      "p": 0.1281,
+      "r": 0.182,
       "method": "normal approximation"
     }
   }

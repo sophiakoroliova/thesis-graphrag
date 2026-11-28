@@ -1,0 +1,863 @@
+{
+  "kb": "ontology_text",
+  "triples": 1835,
+  "facts": {
+    "requires: exported": 217,
+    "requires: direction unknown": 45,
+    "related_to: direction unknown": 68,
+    "uses: exported": 384,
+    "broader: exported": 58,
+    "uses: direction unknown": 22,
+    "example_of: direction unknown": 246,
+    "broader: direction unknown": 14
+  },
+  "conforms": false,
+  "violations": 140,
+  "warnings": 0,
+  "by_shape": {
+    "S3 uses": 125,
+    "S5 cycle": 15
+  },
+  "results": [
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Algebraic Multiplicity",
+      "value": "Algebraic Multiplicity"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Algorithm for Finding the Inverse of a Matrix",
+      "value": "Invertible Matrix Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Algorithm for Finding the Inverse of a Matrix",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Basis",
+      "value": "Basis"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Basis for the Null Space",
+      "value": "Basis for the Null Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Building Block Matrix for Complex Eigenvalues",
+      "value": "Building Block Matrix for Complex Eigenvalues"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Center of Gravity",
+      "value": "Center of Gravity"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Change-of-coordinates Matrix",
+      "value": "Change-of-coordinates Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Change-of-coordinates Matrix",
+      "value": "Invertible Matrix Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Change-of-coordinates Matrix From B to C",
+      "value": "Change-of-coordinates Matrix From B to C"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Characteristic Equation",
+      "value": "Characteristic Equation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Characteristic Polynomial",
+      "value": "Characteristic Polynomial"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Characteristic Polynomial",
+      "value": "Cofactor Expansion"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Classifying Subspaces of R^3 by Dimension",
+      "value": "Classifying Subspaces of R^3 by Dimension"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Classifying Subspaces of R^3 by Dimension",
+      "value": "Invertible Matrix Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Column Space",
+      "value": "Column Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Column Space of a Matrix",
+      "value": "Column Space of a Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Columns of an Invertible Matrix Form a Basis",
+      "value": "Columns of an Invertible Matrix Form a Basis"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Columns of an Invertible Matrix Form a Basis",
+      "value": "Invertible Matrix Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Computing Determinant Using Row Operations",
+      "value": "Computing Determinant Using Row Operations"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Computing Determinant Using Row Reduction",
+      "value": "Computing Determinant Using Row Reduction"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Computing Determinant Using Row Reduction",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Computing Determinant via Row Reduction",
+      "value": "Computing Determinant via Row Reduction"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Consistency Analysis of Matrix Equation",
+      "value": "Consistency Analysis of Matrix Equation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Consistency Analysis of Matrix Equation",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Coordinate Mapping",
+      "value": "Coordinate Mapping"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Coordinate Vector",
+      "value": "Coordinate Vector"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Coordinate mapping as an isomorphism for polynomials",
+      "value": "Coordinate mapping as an isomorphism for polynomials"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Cost Analysis Transformation Example",
+      "value": "Cost Analysis Transformation Example"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Describing Solutions of a Nonhomogeneous System",
+      "value": "Describing Solutions of a Nonhomogeneous System"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Describing a Spanned Set and Linear Dependence",
+      "value": "Describing a Spanned Set and Linear Dependence"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Describing a Spanned Set and Linear Dependence",
+      "value": "Characterization of Linearly Dependent Sets"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determinant",
+      "value": "Determinant"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Linear Independence and Finding Linear Dependence Relations",
+      "value": "Determining Linear Independence and Finding Linear Dependence Relations"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Linear Independence and Finding Linear Dependence Relations",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Linear Independence of Matrix Columns",
+      "value": "Determining Linear Independence of Matrix Columns"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Linear Independence of Matrix Columns",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Linear Independence of Sets of Vectors",
+      "value": "Determining Linear Independence of Sets of Vectors"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Onto and One-to-one Properties of a Linear Transformation",
+      "value": "Determining Onto and One-to-one Properties of a Linear Transformation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Vector Membership in Column Space",
+      "value": "Determining Vector Membership in Column Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Vector Membership in Column Space",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Vector Membership in Null Space",
+      "value": "Determining Vector Membership in Null Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Vector in Column Space",
+      "value": "Determining Vector in Column Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining Vector in Column Space",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining the Rank of a Matrix",
+      "value": "Determining the Rank of a Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Determining the Rank of a Matrix",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Diagonal Matrix",
+      "value": "Diagonal Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Diagonalizing a Matrix with Repeated Eigenvalues",
+      "value": "Diagonalizing a Matrix with Repeated Eigenvalues"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Difference Equation",
+      "value": "Difference Equation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Echelon Form",
+      "value": "Echelon Form"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Eigenspace",
+      "value": "Eigenspace"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Eigenvalue",
+      "value": "Eigenvalue"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Eigenvector",
+      "value": "Eigenvector"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Elementary Matrix",
+      "value": "Elementary Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Elementary Matrix",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding Dimensions of Null Space and Column Space",
+      "value": "Finding Dimensions of Null Space and Column Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding Eigenvalues and Eigenvectors",
+      "value": "Finding Eigenvalues and Eigenvectors"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding Eigenvalues and Eigenvectors",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding Vectors in Column Space and Null Space",
+      "value": "Finding Vectors in Column Space and Null Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding Vectors in Column Space and Null Space",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding a Basis for the Column Space",
+      "value": "Finding a Basis for the Column Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding a Basis for the Column Space",
+      "value": "Finding a Basis for the Column Space of a Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding a Basis for the Column Space of a Matrix",
+      "value": "Finding a Basis for the Column Space of a Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding a Spanning Set for a Null Space",
+      "value": "Finding a Spanning Set for a Null Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding an Eigenspace for a Known Eigenvalue",
+      "value": "Finding an Eigenspace for a Known Eigenvalue"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding an Eigenspace for a Known Eigenvalue",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding the Coordinate Vector Relative to a Basis",
+      "value": "Finding the Coordinate Vector Relative to a Basis"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding the Coordinate Vector Relative to a Basis",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding the Dimension of a Subspace",
+      "value": "Finding the Dimension of a Subspace"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finding the Dimension of a Subspace",
+      "value": "Spanning Set Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finite-dimensional Vector Space",
+      "value": "Finite-dimensional Vector Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Finite-dimensional Vector Space",
+      "value": "Spanning Set Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Free Variable",
+      "value": "Free Variable"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Homogeneous Linear System",
+      "value": "Homogeneous Linear System"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Homogeneous System Solution Example",
+      "value": "Homogeneous System Solution Example"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Homogeneous System Solution Example",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Interpolating Polynomial",
+      "value": "Interpolating Polynomial"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Inverse of a Matrix",
+      "value": "Inverse of a Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Inverse of a Matrix",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Invertible Matrix",
+      "value": "Invertible Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Invertible Matrix Theorem",
+      "value": "Rank Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Isomorphism",
+      "value": "Isomorphism"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Kernel of a Linear Transformation",
+      "value": "Kernel of a Linear Transformation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "LU Factorization",
+      "value": "LU Factorization"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "LU Factorization",
+      "value": "Invertible Matrix Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "LU Factorization",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "LU Factorization Algorithm",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Linear Combination",
+      "value": "Linear Combination"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Linear Dependence Relation",
+      "value": "Linear Dependence Relation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Linear Independence",
+      "value": "Linear Independence"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Linear Transformation",
+      "value": "Linear Transformation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Lower Triangular Matrix",
+      "value": "Lower Triangular Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Matrix Equation",
+      "value": "Matrix Equation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Matrix Multiplication",
+      "value": "Matrix Multiplication"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Matrix Transformation",
+      "value": "Matrix Transformation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Matrix of a Linear Transformation Relative to Bases",
+      "value": "Matrix of a Linear Transformation Relative to Bases"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Null Space Of A Matrix",
+      "value": "Null Space Of A Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Null Space of a Matrix",
+      "value": "Null Space of a Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Properties of One-to-one Linear Transformations",
+      "value": "Properties of One-to-one Linear Transformations"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Properties of One-to-one Linear Transformations",
+      "value": "Invertible Matrix Theorem"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "QR Factorization",
+      "value": "QR Factorization"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Rank",
+      "value": "Rank"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Row Equivalence",
+      "value": "Row Equivalence"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Row Space",
+      "value": "Row Space"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Row-column Rule for Computing AB",
+      "value": "Row-vector Rule for Computing Ax"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Schur Complement",
+      "value": "Schur Complement"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Showing a Linear Transformation is One-to-one and Assessing Onto Property",
+      "value": "Showing a Linear Transformation is One-to-one and Assessing Onto Property"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Showing a Set is a Subspace",
+      "value": "Showing a Set is a Subspace"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Showing a Set is a Subspace",
+      "value": "Theorem 2"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Similar Matrices",
+      "value": "Similar Matrices"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Similar Matrices",
+      "value": "Multiplicative Property of Determinants"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Singular Value Decomposition",
+      "value": "Singular Value Decomposition"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Span",
+      "value": "Span"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Standard Basis",
+      "value": "Standard Basis"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Standard Basis for R^n",
+      "value": "Standard Basis for R^n"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Standard Matrix of a Linear Transformation",
+      "value": "Standard Matrix of a Linear Transformation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Standard Matrix of a Linear Transformation",
+      "value": "Row-vector Rule for Computing Ax"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Subspace",
+      "value": "Subspace"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "System of Linear Equations",
+      "value": "System of Linear Equations"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Transformation",
+      "value": "Transformation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Triangular Matrix",
+      "value": "Triangular Matrix"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Vector Equation",
+      "value": "Vector Equation"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Vector Equation",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Verifying Linear Dependence Using Coordinate Vectors",
+      "value": "Verifying Linear Dependence Using Coordinate Vectors"
+    },
+    {
+      "shape": "S3 uses",
+      "severity": "Violation",
+      "focus": "Verifying Linear Dependence Using Coordinate Vectors",
+      "value": "Row Reduction Algorithm"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Basis",
+      "value": "Basis"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Column Space",
+      "value": "Column Space"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Echelon Form",
+      "value": "Echelon Form"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Linear Combination",
+      "value": "Linear Combination"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Linear Independence",
+      "value": "Linear Independence"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Matrix",
+      "value": "Matrix"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Pivot Column",
+      "value": "Pivot Column"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Pivot Position",
+      "value": "Pivot Position"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Reduced Echelon Form",
+      "value": "Reduced Echelon Form"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Scalar Multiple",
+      "value": "Scalar Multiple"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Span",
+      "value": "Span"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Spanning Set",
+      "value": "Spanning Set"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Subspace",
+      "value": "Subspace"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "System of Linear Equations",
+      "value": "System of Linear Equations"
+    },
+    {
+      "shape": "S5 cycle",
+      "severity": "Violation",
+      "focus": "Vector Equation",
+      "value": "Vector Equation"
+    }
+  ]
+}

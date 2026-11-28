@@ -1,0 +1,1285 @@
+{
+  "kb": "ontology_norm_text",
+  "summary": {
+    "isolated_nodes": 14,
+    "case_duplicates": 0,
+    "uses_schema_violations": 188,
+    "requires_target_not_knowledge": 0,
+    "nodes_on_requires_cycles": 15,
+    "requires_duplicates_broader": 0
+  },
+  "checks": {
+    "nodes_by_class": [
+      {
+        "class": "Example",
+        "n": 205
+      },
+      {
+        "class": "Concept",
+        "n": 147
+      },
+      {
+        "class": "Theorem",
+        "n": 42
+      },
+      {
+        "class": "Method",
+        "n": 12
+      }
+    ],
+    "relationships_by_type": [
+      {
+        "type": "BROADER",
+        "directed": 58,
+        "undirected": 13
+      },
+      {
+        "type": "EXAMPLE_OF",
+        "directed": 0,
+        "undirected": 242
+      },
+      {
+        "type": "RELATED_TO",
+        "directed": 0,
+        "undirected": 66
+      },
+      {
+        "type": "REQUIRES",
+        "directed": 212,
+        "undirected": 43
+      },
+      {
+        "type": "USES",
+        "directed": 360,
+        "undirected": 22
+      }
+    ],
+    "isolated_nodes": [
+      {
+        "n": 14
+      }
+    ],
+    "case_duplicates": [],
+    "uses_schema_violations": [
+      {
+        "source": "Algebraic Multiplicity",
+        "source_class": "Concept",
+        "target": "Characteristic Polynomial",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Algorithm for Finding the Inverse of a Matrix",
+        "source_class": "Method",
+        "target": "Invertible Matrix Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Algorithm for Finding the Inverse of a Matrix",
+        "source_class": "Method",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Basis",
+        "source_class": "Concept",
+        "target": "Eigenvector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Basis",
+        "source_class": "Concept",
+        "target": "Invertible Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Basis for the Null Space",
+        "source_class": "Example",
+        "target": "Parametric Vector Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Building Block Matrix for Complex Eigenvalues",
+        "source_class": "Example",
+        "target": "Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Center of Gravity",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Change-of-coordinates Matrix",
+        "source_class": "Concept",
+        "target": "Coordinate Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Change-of-coordinates Matrix",
+        "source_class": "Concept",
+        "target": "Invertible Matrix Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Change-of-coordinates Matrix",
+        "source_class": "Concept",
+        "target": "Standard Basis",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Change-of-coordinates Matrix From B to C",
+        "source_class": "Concept",
+        "target": "Coordinate Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Characteristic Equation",
+        "source_class": "Concept",
+        "target": "Square Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Characteristic Polynomial",
+        "source_class": "Concept",
+        "target": "Cofactor Expansion",
+        "target_class": "Method"
+      },
+      {
+        "source": "Characteristic Polynomial",
+        "source_class": "Concept",
+        "target": "Eigenvalue",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Classifying Subspaces of R^3 by Dimension",
+        "source_class": "Example",
+        "target": "Invertible Matrix Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Column Space",
+        "source_class": "Concept",
+        "target": "Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Column Space",
+        "source_class": "Concept",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Column Space",
+        "source_class": "Concept",
+        "target": "Matrix Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Column Space",
+        "source_class": "Concept",
+        "target": "Row Equivalence",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Column Space",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Column Space",
+        "source_class": "Concept",
+        "target": "Zero Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Column Space of a Matrix",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Columns of an Invertible Matrix Form a Basis",
+        "source_class": "Example",
+        "target": "Invertible Matrix Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Computing Determinant Using Row Operations",
+        "source_class": "Example",
+        "target": "Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Computing Determinant Using Row Operations",
+        "source_class": "Example",
+        "target": "Triangular Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Computing Determinant Using Row Reduction",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Computing Determinant via Row Reduction",
+        "source_class": "Example",
+        "target": "Elementary Row Operation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Consistency Analysis of Matrix Equation",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Coordinate Mapping",
+        "source_class": "Concept",
+        "target": "Linear Independence",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Coordinate Vector",
+        "source_class": "Concept",
+        "target": "Polynomial",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Coordinate Vector",
+        "source_class": "Concept",
+        "target": "Vector Equation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Coordinate mapping as an isomorphism for polynomials",
+        "source_class": "Example",
+        "target": "Standard Basis",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Cost Analysis Transformation Example",
+        "source_class": "Example",
+        "target": "Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Describing Solutions of a Nonhomogeneous System",
+        "source_class": "Example",
+        "target": "Coefficient Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Describing Solutions of a Nonhomogeneous System",
+        "source_class": "Example",
+        "target": "Elementary Row Operation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Describing Solutions of a Nonhomogeneous System",
+        "source_class": "Example",
+        "target": "Homogeneous Linear System",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Describing a Spanned Set and Linear Dependence",
+        "source_class": "Example",
+        "target": "Characterization of Linearly Dependent Sets",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Determinant",
+        "source_class": "Concept",
+        "target": "Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determinant",
+        "source_class": "Concept",
+        "target": "Linear Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Linear Independence and Finding Linear Dependence Relations",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Determining Linear Independence of Matrix Columns",
+        "source_class": "Example",
+        "target": "Augmented Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Linear Independence of Matrix Columns",
+        "source_class": "Example",
+        "target": "Basic Variable",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Linear Independence of Matrix Columns",
+        "source_class": "Example",
+        "target": "Free Variable",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Linear Independence of Matrix Columns",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Determining Linear Independence of Sets of Vectors",
+        "source_class": "Example",
+        "target": "Scalar Multiple",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Linear Independence of Sets of Vectors",
+        "source_class": "Example",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Linear Independence of Sets of Vectors",
+        "source_class": "Example",
+        "target": "Zero Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Onto and One-to-one Properties of a Linear Transformation",
+        "source_class": "Example",
+        "target": "Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Onto and One-to-one Properties of a Linear Transformation",
+        "source_class": "Example",
+        "target": "Pivot Position",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Onto and One-to-one Properties of a Linear Transformation",
+        "source_class": "Example",
+        "target": "Standard Matrix of a Linear Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Vector Membership in Column Space",
+        "source_class": "Example",
+        "target": "Augmented Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Vector Membership in Column Space",
+        "source_class": "Example",
+        "target": "Consistent System",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Vector Membership in Column Space",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Determining Vector Membership in Null Space",
+        "source_class": "Example",
+        "target": "Matrix-vector Product",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Vector in Column Space",
+        "source_class": "Example",
+        "target": "Consistent System",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Vector in Column Space",
+        "source_class": "Example",
+        "target": "Matrix Equation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining Vector in Column Space",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Determining Vector in Column Space",
+        "source_class": "Example",
+        "target": "System of Linear Equations",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining the Rank of a Matrix",
+        "source_class": "Example",
+        "target": "Pivot Column",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Determining the Rank of a Matrix",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Diagonal Matrix",
+        "source_class": "Concept",
+        "target": "Eigenvalue",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Diagonalizing a Matrix with Repeated Eigenvalues",
+        "source_class": "Example",
+        "target": "Eigenspace",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Difference Equation",
+        "source_class": "Concept",
+        "target": "Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Echelon Form",
+        "source_class": "Concept",
+        "target": "Elementary Row Operation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Eigenspace",
+        "source_class": "Concept",
+        "target": "Eigenvector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Eigenspace",
+        "source_class": "Concept",
+        "target": "Homogeneous Linear System",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Eigenvalue",
+        "source_class": "Concept",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Eigenvalue",
+        "source_class": "Concept",
+        "target": "Scalar Multiple",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Eigenvector",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Eigenvector",
+        "source_class": "Concept",
+        "target": "Nontrivial Solution",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Elementary Matrix",
+        "source_class": "Concept",
+        "target": "Determinant",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Elementary Matrix",
+        "source_class": "Concept",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Finding Dimensions of Null Space and Column Space",
+        "source_class": "Example",
+        "target": "Augmented Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding Dimensions of Null Space and Column Space",
+        "source_class": "Example",
+        "target": "Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding Eigenvalues and Eigenvectors",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Finding Vectors in Column Space and Null Space",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Finding a Basis for the Column Space",
+        "source_class": "Example",
+        "target": "Finding a Basis for the Column Space of a Matrix",
+        "target_class": "Example"
+      },
+      {
+        "source": "Finding a Basis for the Column Space of a Matrix",
+        "source_class": "Example",
+        "target": "Pivot Column",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding a Spanning Set for a Null Space",
+        "source_class": "Example",
+        "target": "Augmented Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding a Spanning Set for a Null Space",
+        "source_class": "Example",
+        "target": "Basic Variable",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding a Spanning Set for a Null Space",
+        "source_class": "Example",
+        "target": "Free Variable",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding a Spanning Set for a Null Space",
+        "source_class": "Example",
+        "target": "Reduced Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding a Spanning Set for a Null Space",
+        "source_class": "Example",
+        "target": "Spanning Set",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding an Eigenspace for a Known Eigenvalue",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Finding the Coordinate Vector Relative to a Basis",
+        "source_class": "Example",
+        "target": "Augmented Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding the Coordinate Vector Relative to a Basis",
+        "source_class": "Example",
+        "target": "Inverse of a Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding the Coordinate Vector Relative to a Basis",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Finding the Coordinate Vector Relative to a Basis",
+        "source_class": "Example",
+        "target": "Span",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding the Coordinate Vector Relative to a Basis",
+        "source_class": "Example",
+        "target": "Vector Equation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Finding the Dimension of a Subspace",
+        "source_class": "Example",
+        "target": "Spanning Set Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Finite-dimensional Vector Space",
+        "source_class": "Concept",
+        "target": "Spanning Set Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Free Variable",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Homogeneous Linear System",
+        "source_class": "Concept",
+        "target": "Augmented Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Homogeneous System Solution Example",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Interpolating Polynomial",
+        "source_class": "Concept",
+        "target": "System of Linear Equations",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Inverse of a Matrix",
+        "source_class": "Concept",
+        "target": "Adjugate",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Inverse of a Matrix",
+        "source_class": "Concept",
+        "target": "Determinant",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Inverse of a Matrix",
+        "source_class": "Concept",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Invertible Matrix",
+        "source_class": "Concept",
+        "target": "Elementary Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Invertible Matrix",
+        "source_class": "Concept",
+        "target": "Pivot Column",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Invertible Matrix",
+        "source_class": "Concept",
+        "target": "Reduced Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Invertible Matrix",
+        "source_class": "Concept",
+        "target": "Row Equivalence",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Invertible Matrix Theorem",
+        "source_class": "Theorem",
+        "target": "Rank Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Isomorphism",
+        "source_class": "Concept",
+        "target": "Dimension",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Kernel of a Linear Transformation",
+        "source_class": "Concept",
+        "target": "Span",
+        "target_class": "Concept"
+      },
+      {
+        "source": "LU Factorization",
+        "source_class": "Concept",
+        "target": "Invertible Matrix Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "LU Factorization",
+        "source_class": "Concept",
+        "target": "Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "LU Factorization",
+        "source_class": "Concept",
+        "target": "Pivot Column",
+        "target_class": "Concept"
+      },
+      {
+        "source": "LU Factorization",
+        "source_class": "Concept",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "LU Factorization Algorithm",
+        "source_class": "Method",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Linear Combination",
+        "source_class": "Concept",
+        "target": "Vector Space",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Dependence Relation",
+        "source_class": "Concept",
+        "target": "Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Dependence Relation",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Independence",
+        "source_class": "Concept",
+        "target": "Determinant",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Independence",
+        "source_class": "Concept",
+        "target": "Vector Space",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Polynomial",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Scalar Multiplication",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Standard Basis",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Vector Addition",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Linear Transformation",
+        "source_class": "Concept",
+        "target": "Zero Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Lower Triangular Matrix",
+        "source_class": "Concept",
+        "target": "Partitioned Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Equation",
+        "source_class": "Concept",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Equation",
+        "source_class": "Concept",
+        "target": "Invertible Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Equation",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Equation",
+        "source_class": "Concept",
+        "target": "Matrix Multiplication",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Multiplication",
+        "source_class": "Concept",
+        "target": "Elementary Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Multiplication",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Multiplication",
+        "source_class": "Concept",
+        "target": "Transfer Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Multiplication",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Transformation",
+        "source_class": "Concept",
+        "target": "Eigenvector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Transformation",
+        "source_class": "Concept",
+        "target": "Matrix-vector Product",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix Transformation",
+        "source_class": "Concept",
+        "target": "Range of a Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix of a Linear Transformation Relative to Bases",
+        "source_class": "Concept",
+        "target": "Coordinate Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix of a Linear Transformation Relative to Bases",
+        "source_class": "Concept",
+        "target": "Identity Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Matrix of a Linear Transformation Relative to Bases",
+        "source_class": "Concept",
+        "target": "Matrix Multiplication",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Null Space of a Matrix",
+        "source_class": "Concept",
+        "target": "Dimension",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Null Space of a Matrix",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Null Space of a Matrix",
+        "source_class": "Concept",
+        "target": "Parametric Vector Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Null Space of a Matrix",
+        "source_class": "Concept",
+        "target": "Row Equivalence",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Null Space of a Matrix",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Properties of One-to-one Linear Transformations",
+        "source_class": "Example",
+        "target": "Invertible Matrix Theorem",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Properties of One-to-one Linear Transformations",
+        "source_class": "Example",
+        "target": "Linear Independence",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Properties of One-to-one Linear Transformations",
+        "source_class": "Example",
+        "target": "One-to-one Mapping",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Properties of One-to-one Linear Transformations",
+        "source_class": "Example",
+        "target": "Onto Mapping",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Properties of One-to-one Linear Transformations",
+        "source_class": "Example",
+        "target": "Standard Matrix of a Linear Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "QR Factorization",
+        "source_class": "Concept",
+        "target": "Upper Triangular Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Rank",
+        "source_class": "Concept",
+        "target": "Echelon Form",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Rank",
+        "source_class": "Concept",
+        "target": "Pivot Column",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Row Equivalence",
+        "source_class": "Concept",
+        "target": "Homogeneous Linear System",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Row Equivalence",
+        "source_class": "Concept",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Row Space",
+        "source_class": "Concept",
+        "target": "Linear Combination",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Row Space",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Row-column Rule for Computing AB",
+        "source_class": "Method",
+        "target": "Row-vector Rule for Computing Ax",
+        "target_class": "Method"
+      },
+      {
+        "source": "Schur Complement",
+        "source_class": "Concept",
+        "target": "Matrix Factorization",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Showing a Linear Transformation is One-to-one and Assessing Onto Property",
+        "source_class": "Example",
+        "target": "Standard Matrix of a Linear Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Showing a Set is a Subspace",
+        "source_class": "Example",
+        "target": "Homogeneous Linear System",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Similar Matrices",
+        "source_class": "Concept",
+        "target": "Inverse of a Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Similar Matrices",
+        "source_class": "Concept",
+        "target": "Matrix Multiplication",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Similar Matrices",
+        "source_class": "Concept",
+        "target": "Multiplicative Property of Determinants",
+        "target_class": "Theorem"
+      },
+      {
+        "source": "Similar Matrices",
+        "source_class": "Concept",
+        "target": "Trace",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Singular Value Decomposition",
+        "source_class": "Concept",
+        "target": "Column Space",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Singular Value Decomposition",
+        "source_class": "Concept",
+        "target": "Diagonal Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Singular Value Decomposition",
+        "source_class": "Concept",
+        "target": "Null Space of a Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Singular Value Decomposition",
+        "source_class": "Concept",
+        "target": "Rank",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Singular Value Decomposition",
+        "source_class": "Concept",
+        "target": "Row Space",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Span",
+        "source_class": "Concept",
+        "target": "Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Span",
+        "source_class": "Concept",
+        "target": "System of Linear Equations",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Span",
+        "source_class": "Concept",
+        "target": "Vector Equation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Standard Basis",
+        "source_class": "Concept",
+        "target": "Coordinate Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Standard Basis",
+        "source_class": "Concept",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Standard Basis for R^n",
+        "source_class": "Example",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Standard Matrix of a Linear Transformation",
+        "source_class": "Concept",
+        "target": "Identity Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Standard Matrix of a Linear Transformation",
+        "source_class": "Concept",
+        "target": "Matrix Multiplication",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Standard Matrix of a Linear Transformation",
+        "source_class": "Concept",
+        "target": "Row-vector Rule for Computing Ax",
+        "target_class": "Method"
+      },
+      {
+        "source": "Standard Matrix of a Linear Transformation",
+        "source_class": "Concept",
+        "target": "Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Subspace",
+        "source_class": "Concept",
+        "target": "Linear Transformation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "System of Linear Equations",
+        "source_class": "Concept",
+        "target": "Elementary Row Operation",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Transformation",
+        "source_class": "Concept",
+        "target": "Vector",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Triangular Matrix",
+        "source_class": "Concept",
+        "target": "Determinant",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Vector Equation",
+        "source_class": "Concept",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      },
+      {
+        "source": "Vector Equation",
+        "source_class": "Concept",
+        "target": "Scalar Multiple",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Vector Equation",
+        "source_class": "Concept",
+        "target": "Vector Addition",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Verifying Linear Dependence Using Coordinate Vectors",
+        "source_class": "Example",
+        "target": "Augmented Matrix",
+        "target_class": "Concept"
+      },
+      {
+        "source": "Verifying Linear Dependence Using Coordinate Vectors",
+        "source_class": "Example",
+        "target": "Row Reduction Algorithm",
+        "target_class": "Method"
+      }
+    ],
+    "requires_target_not_knowledge": [],
+    "requires_cycles": [
+      {
+        "name": "Basis"
+      },
+      {
+        "name": "Column Space"
+      },
+      {
+        "name": "Echelon Form"
+      },
+      {
+        "name": "Linear Combination"
+      },
+      {
+        "name": "Linear Independence"
+      },
+      {
+        "name": "Matrix"
+      },
+      {
+        "name": "Pivot Column"
+      },
+      {
+        "name": "Pivot Position"
+      },
+      {
+        "name": "Reduced Echelon Form"
+      },
+      {
+        "name": "Scalar Multiple"
+      },
+      {
+        "name": "Span"
+      },
+      {
+        "name": "Spanning Set"
+      },
+      {
+        "name": "Subspace"
+      },
+      {
+        "name": "System of Linear Equations"
+      },
+      {
+        "name": "Vector Equation"
+      }
+    ],
+    "requires_duplicates_broader": [],
+    "top_degree": [
+      {
+        "name": "Matrix",
+        "degree": 64
+      },
+      {
+        "name": "Linear Transformation",
+        "degree": 51
+      },
+      {
+        "name": "Row Reduction Algorithm",
+        "degree": 40
+      },
+      {
+        "name": "Null Space of a Matrix",
+        "degree": 36
+      },
+      {
+        "name": "Column Space",
+        "degree": 36
+      },
+      {
+        "name": "Determinant",
+        "degree": 35
+      },
+      {
+        "name": "Basis",
+        "degree": 35
+      },
+      {
+        "name": "Span",
+        "degree": 34
+      },
+      {
+        "name": "Invertible Matrix Theorem",
+        "degree": 34
+      },
+      {
+        "name": "Matrix Multiplication",
+        "degree": 33
+      }
+    ]
+  }
+}

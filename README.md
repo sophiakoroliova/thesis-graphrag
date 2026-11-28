@@ -34,6 +34,10 @@ src/
   ask_kb.py         queries a knowledge base
   compare_kb.py     side-by-side table of graph metrics
   normalize_kb.py   post-processing: merge synonyms into canonical ontology names, fix types
+  repair_types.py   schema repair: 'uses' edges that violate the domain/range of uses -> 'requires'
+  kg_export.py      the graph as typed, directed facts (shared by the two checks below)
+  validate_shacl.py SHACL validation of a built graph against ontology/la-shapes.ttl (pySHACL)
+  export_neo4j.py   load a built graph into Neo4j and run Cypher quality checks
   eval_relations.py relations vs. the ontology's own relations (gold standard), manual review sample
   eval_answers.py   answer quality (claim-based metrics, LLM judge), latency, Wilcoxon test
   ontology.py       reads the domain ontology (classes, relation types, vocabulary)
@@ -48,8 +52,10 @@ tests/
   test_normalize.py   offline tests of the normalisation plan
   test_eval_relations.py  offline tests of relation evaluation and the review CSV
   test_eval_answers.py    offline tests of answer evaluation: question set, metrics, Wilcoxon test
+  test_repair_types.py    offline tests of the schema repair of relation types
+  test_graph_checks.py    offline tests of the RDF export, SHACL validation and Neo4j load rows
 eval/
-  questions.json      50 questions with reference answers and textbook pages
+  questions.json      70 questions with reference answers and textbook pages
   questions_review.csv  check of every reference answer against the textbook
   test_smoke.py       end-to-end run on chapter 3 (pytest --smoke, about $0.15)
 run_all.py          the whole local pipeline in one command
@@ -103,6 +109,7 @@ The ontology's own relations between elements are **not** given to the extractor
 ```powershell
 python run_all.py --text-only --ontology       # proposed method, all chapters
 python src/normalize_kb.py --run               # + normalisation -> rag_storage/ontology_norm_text
+python src/repair_types.py --run               # + schema repair of relation types -> rag_storage/ontology_norm_schema_text
 python src/inspect_kb.py rag_storage/ontology_norm_text
 python src/compare_kb.py baseline_text ontology_text ontology_norm_text
 ```
@@ -113,6 +120,7 @@ python src/compare_kb.py baseline_text ontology_text ontology_norm_text
 python src/eval_relations.py rag_storage/baseline_text
 python src/eval_relations.py rag_storage/ontology_text
 python src/eval_relations.py rag_storage/ontology_norm_text
+python src/eval_relations.py rag_storage/ontology_norm_schema_text
 ```
 
 Manual review of predicted prerequisites that are absent from the gold standard (already done; the labelled sample is `results/review_requires_ontology_norm_text.csv`):
@@ -127,7 +135,7 @@ An existing review CSV is never overwritten without `--force`, and it is scored 
 
 ## Answer quality and latency
 
-50 questions (`eval/questions.json`): 15 definitions, 15 relations, 10 prerequisites, 10 cross-chapter questions, each with a reference answer and the textbook pages it is based on. Both knowledge bases (`baseline_text`, `ontology_norm_text`) answer every question with the LLM cache switched off.
+70 questions (`eval/questions.json`): 15 definitions, 15 relations, 30 prerequisites (P11–P30 added in a second round to give the prerequisite type enough questions for a paired test), 10 cross-chapter questions, each with a reference answer and the textbook pages it is based on. Both knowledge bases (`baseline_text`, `ontology_norm_text`) answer every question with the LLM cache switched off.
 
 | Metric | Definition |
 |---|---|
@@ -203,3 +211,23 @@ The `--text-only` mode was chosen for cost reasons: full multimodal processing o
 | Prerequisites (`requires`): directed recall | — | 34% |
 
 \* 50 randomly sampled predicted prerequisites absent from the gold standard were labelled manually (`results/review_requires_ontology_norm_text.csv`); 50% were judged correct.
+
+### Graph checks: SHACL and Neo4j
+
+The graph of a knowledge base is exported to RDF and validated with pySHACL against the shapes of `ontology/la-shapes.ttl` that apply to a built graph (S3: domain/range of `requires` and `uses`, S5: no prerequisite cycles, S6: `requires` duplicating `broader`). Only edges whose direction is stated in their description are exported. No API calls.
+
+```
+python src/validate_shacl.py rag_storage/ontology_text
+python src/validate_shacl.py rag_storage/ontology_norm_text
+python src/validate_shacl.py rag_storage/ontology_norm_schema_text      # -> results/shacl_<kb>.json
+```
+
+The same graphs can be loaded into Neo4j (e.g. Neo4j Desktop, a local DBMS) for exploration in Neo4j Browser and for the same checks in Cypher. Set `NEO4J_URI`, `NEO4J_USER`, `NEO4J_PASSWORD` in `.env`, then:
+
+```
+python src/export_neo4j.py rag_storage/baseline_text
+python src/export_neo4j.py rag_storage/ontology_norm_text
+python src/export_neo4j.py rag_storage/ontology_norm_schema_text        # -> results/neo4j_checks_<kb>.json
+python src/export_neo4j.py --cypher                                     # the check queries, for Neo4j Browser
+```
+

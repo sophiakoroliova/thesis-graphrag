@@ -1,0 +1,217 @@
+{
+  "kb": "baseline_text",
+  "summary": {
+    "isolated_nodes": 154,
+    "case_duplicates": 18,
+    "uses_schema_violations": 0,
+    "requires_target_not_knowledge": 0,
+    "nodes_on_requires_cycles": 0,
+    "requires_duplicates_broader": 0
+  },
+  "checks": {
+    "nodes_by_class": [
+      {
+        "class": "other",
+        "n": 540
+      },
+      {
+        "class": "Concept",
+        "n": 493
+      },
+      {
+        "class": "Method",
+        "n": 100
+      },
+      {
+        "class": "Theorem",
+        "n": 9
+      }
+    ],
+    "relationships_by_type": [
+      {
+        "type": "RELATED",
+        "directed": 0,
+        "undirected": 1635
+      }
+    ],
+    "isolated_nodes": [
+      {
+        "n": 154
+      }
+    ],
+    "case_duplicates": [
+      {
+        "key": "change-of-coordinates matrix",
+        "names": [
+          "Change-of-Coordinates Matrix",
+          "Change-Of-Coordinates Matrix"
+        ]
+      },
+      {
+        "key": "exercises 23 and 24",
+        "names": [
+          "Exercises 23 And 24",
+          "Exercises 23 and 24"
+        ]
+      },
+      {
+        "key": "matrix ab",
+        "names": [
+          "Matrix AB",
+          "Matrix Ab"
+        ]
+      },
+      {
+        "key": "partitioned matrices",
+        "names": [
+          "Partitioned Matrices",
+          "Partitioned matrices"
+        ]
+      },
+      {
+        "key": "r n",
+        "names": [
+          "R n",
+          "R N"
+        ]
+      },
+      {
+        "key": "standard basis for r^n",
+        "names": [
+          "Standard Basis For R^n",
+          "Standard Basis for R^n"
+        ]
+      },
+      {
+        "key": "v1",
+        "names": [
+          "V1",
+          "v1"
+        ]
+      },
+      {
+        "key": "v2",
+        "names": [
+          "V2",
+          "v2"
+        ]
+      },
+      {
+        "key": "v3",
+        "names": [
+          "V3",
+          "v3"
+        ]
+      },
+      {
+        "key": "v_1",
+        "names": [
+          "v_1",
+          "V_1"
+        ]
+      },
+      {
+        "key": "v_2",
+        "names": [
+          "v_2",
+          "V_2"
+        ]
+      },
+      {
+        "key": "vector v1",
+        "names": [
+          "Vector V1",
+          "Vector v1"
+        ]
+      },
+      {
+        "key": "vector v2",
+        "names": [
+          "Vector V2",
+          "Vector v2"
+        ]
+      },
+      {
+        "key": "vector v3",
+        "names": [
+          "Vector V3",
+          "Vector v3"
+        ]
+      },
+      {
+        "key": "vector v_1",
+        "names": [
+          "Vector v_1",
+          "Vector V_1"
+        ]
+      },
+      {
+        "key": "vector v_2",
+        "names": [
+          "Vector v_2",
+          "Vector V_2"
+        ]
+      },
+      {
+        "key": "vector x",
+        "names": [
+          "Vector X",
+          "Vector x"
+        ]
+      },
+      {
+        "key": "w",
+        "names": [
+          "w",
+          "W"
+        ]
+      }
+    ],
+    "uses_schema_violations": [],
+    "requires_target_not_knowledge": [],
+    "requires_cycles": [],
+    "requires_duplicates_broader": [],
+    "top_degree": [
+      {
+        "name": "Matrix A",
+        "degree": 229
+      },
+      {
+        "name": "Vector Space V",
+        "degree": 37
+      },
+      {
+        "name": "Linear Transformation",
+        "degree": 35
+      },
+      {
+        "name": "Matrix B",
+        "degree": 35
+      },
+      {
+        "name": "Augmented Matrix",
+        "degree": 32
+      },
+      {
+        "name": "T",
+        "degree": 32
+      },
+      {
+        "name": "H",
+        "degree": 29
+      },
+      {
+        "name": "Linear Transformation T",
+        "degree": 28
+      },
+      {
+        "name": "Vector U",
+        "degree": 27
+      },
+      {
+        "name": "Span",
+        "degree": 26
+      }
+    ]
+  }
+}

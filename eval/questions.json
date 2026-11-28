@@ -514,6 +514,265 @@
       ]
     },
     {
+      "id": "P11",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the Invertible Matrix Theorem?",
+      "reference": "The theorem states that, for a square n x n matrix A, being invertible is equivalent to being row equivalent to the identity matrix, having n pivot positions, Ax = 0 having only the trivial solution, the columns being linearly independent and spanning R^n, the map x -> Ax being one-to-one and onto, and A^T being invertible. So it requires invertible matrices, row equivalence and the identity matrix, pivot positions, the trivial solution of a homogeneous equation, linear independence, span, one-to-one and onto mappings, and the transpose.",
+      "pages": [
+        114
+      ],
+      "chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P12",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying Cramer's rule?",
+      "reference": "Cramer's rule gives the unique solution of Ax = b for an invertible n x n matrix A as x_i = det A_i(b) / det A, where A_i(b) is A with column i replaced by b. So it requires invertible matrices, determinants and the matrix equation Ax = b.",
+      "pages": [
+        179
+      ],
+      "chapters": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "P13",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying an isomorphism of vector spaces?",
+      "reference": "An isomorphism is a one-to-one linear transformation from a vector space V onto a vector space W, so it requires vector spaces, linear transformations, and one-to-one and onto mappings.",
+      "pages": [
+        222
+      ],
+      "chapters": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "P14",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying a subspace of a vector space?",
+      "reference": "A subspace of a vector space V is a subset H that contains the zero vector of V and is closed under vector addition and multiplication by scalars, so it requires vector spaces, the zero vector, sums of vectors and scalar multiples.",
+      "pages": [
+        195
+      ],
+      "chapters": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "P15",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the standard matrix of a linear transformation?",
+      "reference": "For a linear transformation T from R^n to R^m, the standard matrix is the unique m x n matrix A with T(x) = Ax for all x; its j-th column is T(e_j), where e_j is the j-th column of the identity matrix. So it requires linear transformations, the matrix-vector product (matrix transformations) and the identity matrix.",
+      "pages": [
+        72
+      ],
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": "P16",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the coordinate mapping determined by a basis?",
+      "reference": "The coordinate mapping x -> [x]_B sends a vector to its B-coordinate vector, whose entries are the weights of x in the basis B; it is a one-to-one linear transformation from V onto R^n. So it requires a basis, coordinate vectors relative to a basis, and the notion of a transformation (mapping).",
+      "pages": [
+        218,
+        221
+      ],
+      "chapters": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "P17",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the algorithm for finding the inverse of a matrix?",
+      "reference": "The algorithm row reduces the augmented matrix [A I]; if A is row equivalent to I, then [A I] is row equivalent to [I A^-1], otherwise A is not invertible. So it requires the inverse of a matrix, the identity matrix, augmented matrices, row reduction and row equivalence.",
+      "pages": [
+        110
+      ],
+      "chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P18",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the inverse formula A^-1 = (1/det A) adj A?",
+      "reference": "The formula expresses the inverse of an invertible n x n matrix A through its determinant and its adjugate (the transposed matrix of cofactors), so it requires invertible matrices and the inverse, determinants, cofactors and the adjugate.",
+      "pages": [
+        181
+      ],
+      "chapters": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "P19",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying basic variables of a linear system?",
+      "reference": "Basic variables are the variables that correspond to pivot columns of the (augmented) matrix of the system; the remaining variables are free. So they require the augmented matrix of a system, row reduction to echelon form, and pivot positions and pivot columns.",
+      "pages": [
+        18
+      ],
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": "P20",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the Unique Representation Theorem?",
+      "reference": "The theorem states that if B = {b1, ..., bn} is a basis for a vector space V, then every x in V can be written as x = c1 b1 + ... + cn bn with a unique set of scalars. So it requires vector spaces, linear combinations and a basis (a linearly independent spanning set).",
+      "pages": [
+        218
+      ],
+      "chapters": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "P21",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the matrix equation Ax = b?",
+      "reference": "Ax is defined as the linear combination of the columns of A with the entries of x as weights, and an equation of the form Ax = b is called a matrix equation, as opposed to a vector equation. So it requires the matrix-vector product, linear combinations and vector equations.",
+      "pages": [
+        35,
+        36
+      ],
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": "P22",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the matrix of a linear transformation relative to two bases?",
+      "reference": "For a linear transformation T from V to W with bases B and C, the matrix M = [[T(b1)]_C ... [T(bn)]_C] satisfies [T(x)]_C = M [x]_B. So it requires linear transformations between vector spaces, bases and coordinate vectors relative to a basis.",
+      "pages": [
+        291
+      ],
+      "chapters": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "P23",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the parametric vector form of a solution set?",
+      "reference": "A solution set is in parametric vector form when it is written explicitly with vectors, for example x = s u + t v with free parameters s and t. So it requires solution sets of linear systems, free variables and linear combinations of vectors.",
+      "pages": [
+        45
+      ],
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": "P24",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the Rank Theorem?",
+      "reference": "The Rank Theorem states that if A has n columns, then rank A + dim Nul A = n, so it requires the rank of a matrix (the dimension of its column space), the null space of a matrix and dimension.",
+      "pages": [
+        158,
+        236
+      ],
+      "chapters": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "P25",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the adjugate of a matrix?",
+      "reference": "The adjugate (classical adjoint) adj A is the matrix whose (i, j) entry is the cofactor C_ji, that is, the transposed matrix of cofactors of A. So it requires cofactors (and therefore determinants) and the transpose of a matrix.",
+      "pages": [
+        181
+      ],
+      "chapters": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "P26",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying elementary matrices?",
+      "reference": "An elementary matrix is obtained by performing a single elementary row operation on an identity matrix, so it requires elementary row operations and the identity matrix.",
+      "pages": [
+        108
+      ],
+      "chapters": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "P27",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying linear independence?",
+      "reference": "A set {v1, ..., vp} is linearly independent if the vector equation x1 v1 + ... + xp vp = 0 has only the trivial solution, so it requires vector equations and linear combinations, homogeneous equations and the trivial solution.",
+      "pages": [
+        57
+      ],
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": "P28",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the kernel of a linear transformation?",
+      "reference": "The kernel of a linear transformation T from V to W is the set of all u in V with T(u) = 0, the zero vector of W; for T(x) = Ax it is the null space of A. So it requires linear transformations between vector spaces and the zero vector.",
+      "pages": [
+        206
+      ],
+      "chapters": [
+        1,
+        4
+      ]
+    },
+    {
+      "id": "P29",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying linear transformations?",
+      "reference": "A transformation (mapping) T is linear if T(u + v) = T(u) + T(v) and T(cu) = cT(u) for all u, v in its domain and all scalars c, so it requires transformations with their domain, sums of vectors and scalar multiples.",
+      "pages": [
+        66
+      ],
+      "chapters": [
+        1
+      ]
+    },
+    {
+      "id": "P30",
+      "type": "prerequisite",
+      "question": "Which concepts must be understood before studying the Spanning Set Theorem?",
+      "reference": "For a set S = {v1, ..., vp} in V with H = Span S, the theorem says that removing a vector that is a linear combination of the others leaves a set that still spans H, and that if H is not {0}, some subset of S is a basis for H. So it requires span (spanning sets), linear combinations, vector spaces and bases.",
+      "pages": [
+        212
+      ],
+      "chapters": [
+        1,
+        4
+      ]
+    },
+    {
       "id": "C01",
       "type": "cross-chapter",
       "question": "Which conditions are equivalent to the invertibility of an n x n matrix A? List the conditions that the textbook adds to the Invertible Matrix Theorem in later chapters as well.",

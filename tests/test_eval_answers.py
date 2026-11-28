@@ -11,9 +11,9 @@ import eval_answers as ea
 # ---------- question set ----------
 def test_question_set():
     qs = ea.load_questions()
-    assert len(qs) == 50 and len({q["id"] for q in qs}) == 50
+    assert len(qs) == 70 and len({q["id"] for q in qs}) == 70
     counts = {t: sum(q["type"] == t for q in qs) for t in ea.TYPES}
-    assert counts == {"definition": 15, "relation": 15, "prerequisite": 10, "cross-chapter": 10}
+    assert counts == {"definition": 15, "relation": 15, "prerequisite": 30, "cross-chapter": 10}
     # every cited page lies inside the corpus (book page = PDF page - 17)
     book_ranges = [(a - 17, b - 17) for ranges in config.CHAPTER_RANGES.values() for a, b in ranges]
     for q in qs:

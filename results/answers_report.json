@@ -3,36 +3,36 @@
     "baseline_text",
     "ontology_norm_text"
   ],
-  "questions": 50,
+  "questions": 70,
   "overall": {
     "judge_score": {
-      "baseline_text": 4.8,
-      "ontology_norm_text": 4.88,
+      "baseline_text": 4.829,
+      "ontology_norm_text": 4.9,
       "wilcoxon": {
-        "n": 3,
-        "w_plus": 6.0,
+        "n": 4,
+        "w_plus": 10.0,
         "w_minus": 0,
-        "z": 1.633,
-        "p": 0.25,
-        "r": 0.943,
+        "z": 1.89,
+        "p": 0.125,
+        "r": 0.945,
         "method": "exact"
       }
     },
     "fc_recall": {
-      "baseline_text": 0.818,
-      "ontology_norm_text": 0.829,
+      "baseline_text": 0.784,
+      "ontology_norm_text": 0.804,
       "wilcoxon": {
-        "n": 17,
-        "w_plus": 86.5,
-        "w_minus": 66.5,
-        "z": 0.474,
-        "p": 0.6513,
-        "r": 0.115,
-        "method": "exact"
+        "n": 30,
+        "w_plus": 279.0,
+        "w_minus": 186.0,
+        "z": 0.957,
+        "p": 0.3384,
+        "r": 0.175,
+        "method": "normal approximation"
       }
     },
     "fc_contradicted": {
-      "baseline_text": 0.003,
+      "baseline_text": 0.002,
       "ontology_norm_text": 0.0,
       "wilcoxon": {
         "n": 1,
@@ -45,41 +45,41 @@
       }
     },
     "faithfulness": {
-      "baseline_text": 0.982,
-      "ontology_norm_text": 0.994,
+      "baseline_text": 0.946,
+      "ontology_norm_text": 0.991,
       "wilcoxon": {
-        "n": 5,
-        "w_plus": 12.0,
-        "w_minus": 3.0,
-        "z": 1.214,
-        "p": 0.3125,
-        "r": 0.543,
+        "n": 14,
+        "w_plus": 94.0,
+        "w_minus": 11.0,
+        "z": 2.607,
+        "p": 0.0063,
+        "r": 0.697,
         "method": "exact"
       }
     },
     "fc_precision": {
-      "baseline_text": 0.491,
-      "ontology_norm_text": 0.495,
+      "baseline_text": 0.451,
+      "ontology_norm_text": 0.444,
       "wilcoxon": {
-        "n": 45,
-        "w_plus": 564.0,
-        "w_minus": 471.0,
-        "z": 0.525,
-        "p": 0.5997,
-        "r": 0.078,
+        "n": 64,
+        "w_plus": 1057.0,
+        "w_minus": 1023.0,
+        "z": 0.114,
+        "p": 0.9095,
+        "r": 0.014,
         "method": "normal approximation"
       }
     },
     "fc_f1": {
-      "baseline_text": 0.571,
-      "ontology_norm_text": 0.573,
+      "baseline_text": 0.529,
+      "ontology_norm_text": 0.529,
       "wilcoxon": {
-        "n": 46,
-        "w_plus": 580.5,
-        "w_minus": 500.5,
-        "z": 0.437,
-        "p": 0.6621,
-        "r": 0.064,
+        "n": 66,
+        "w_plus": 1182.0,
+        "w_minus": 1029.0,
+        "z": 0.489,
+        "p": 0.6251,
+        "r": 0.06,
         "method": "normal approximation"
       }
     }
@@ -248,30 +248,30 @@
       }
     },
     "prerequisite": {
-      "n": 10,
+      "n": 30,
       "judge_score": {
-        "baseline_text": 4.5,
-        "ontology_norm_text": 4.8,
+        "baseline_text": 4.767,
+        "ontology_norm_text": 4.9,
         "wilcoxon": {
-          "n": 2,
-          "w_plus": 3.0,
+          "n": 3,
+          "w_plus": 6.0,
           "w_minus": 0,
-          "z": 1.342,
-          "p": 0.5,
-          "r": 0.949,
+          "z": 1.633,
+          "p": 0.25,
+          "r": 0.943,
           "method": "exact"
         }
       },
       "fc_recall": {
-        "baseline_text": 0.638,
-        "ontology_norm_text": 0.81,
+        "baseline_text": 0.679,
+        "ontology_norm_text": 0.766,
         "wilcoxon": {
-          "n": 7,
-          "w_plus": 24.5,
-          "w_minus": 3.5,
-          "z": 1.778,
-          "p": 0.0938,
-          "r": 0.672,
+          "n": 20,
+          "w_plus": 156.0,
+          "w_minus": 54.0,
+          "z": 1.906,
+          "p": 0.0566,
+          "r": 0.426,
           "method": "exact"
         }
       },
@@ -289,42 +289,42 @@
         }
       },
       "faithfulness": {
-        "baseline_text": 0.945,
-        "ontology_norm_text": 1.0,
+        "baseline_text": 0.885,
+        "ontology_norm_text": 0.989,
         "wilcoxon": {
-          "n": 1,
-          "w_plus": 1.0,
-          "w_minus": 0,
-          "z": 1.0,
-          "p": 1.0,
-          "r": 1.0,
+          "n": 10,
+          "w_plus": 51.0,
+          "w_minus": 4.0,
+          "z": 2.397,
+          "p": 0.0137,
+          "r": 0.758,
           "method": "exact"
         }
       },
       "fc_precision": {
-        "baseline_text": 0.181,
-        "ontology_norm_text": 0.198,
+        "baseline_text": 0.294,
+        "ontology_norm_text": 0.275,
         "wilcoxon": {
-          "n": 8,
-          "w_plus": 21.0,
-          "w_minus": 15.0,
-          "z": 0.42,
-          "p": 0.7422,
-          "r": 0.149,
-          "method": "exact"
+          "n": 27,
+          "w_plus": 179.0,
+          "w_minus": 199.0,
+          "z": -0.24,
+          "p": 0.8101,
+          "r": -0.046,
+          "method": "normal approximation"
         }
       },
       "fc_f1": {
-        "baseline_text": 0.246,
-        "ontology_norm_text": 0.302,
+        "baseline_text": 0.366,
+        "ontology_norm_text": 0.38,
         "wilcoxon": {
-          "n": 9,
-          "w_plus": 28.0,
-          "w_minus": 17.0,
-          "z": 0.652,
-          "p": 0.5703,
-          "r": 0.217,
-          "method": "exact"
+          "n": 29,
+          "w_plus": 244.0,
+          "w_minus": 191.0,
+          "z": 0.573,
+          "p": 0.5666,
+          "r": 0.106,
+          "method": "normal approximation"
         }
       }
     },
@@ -412,11 +412,11 @@
   },
   "latency": {
     "baseline_text": {
-      "questions": 50,
+      "questions": 70,
       "runs_excluded_retries": 0,
-      "median_s": 2.55,
-      "p90_s": 2.98,
-      "mean_input_tokens_per_query": 29062,
+      "median_s": 2.69,
+      "p90_s": 3.07,
+      "mean_input_tokens_per_query": 29043,
       "per_question_median_s": {
         "D01": 2.15,
         "D02": 2.98,
@@ -467,15 +467,35 @@
         "C07": 2.47,
         "C08": 2.3,
         "C09": 2.53,
-        "C10": 2.96
+        "C10": 2.96,
+        "P11": 3.47,
+        "P12": 2.86,
+        "P13": 2.87,
+        "P14": 3.07,
+        "P15": 3.06,
+        "P16": 3.01,
+        "P17": 3.12,
+        "P18": 2.65,
+        "P19": 2.73,
+        "P20": 2.79,
+        "P21": 2.45,
+        "P22": 2.66,
+        "P23": 3.27,
+        "P24": 2.86,
+        "P25": 3.37,
+        "P26": 2.76,
+        "P27": 2.76,
+        "P28": 2.96,
+        "P29": 2.86,
+        "P30": 2.95
       }
     },
     "ontology_norm_text": {
-      "questions": 50,
+      "questions": 70,
       "runs_excluded_retries": 0,
-      "median_s": 2.65,
-      "p90_s": 2.96,
-      "mean_input_tokens_per_query": 28911,
+      "median_s": 2.69,
+      "p90_s": 3.19,
+      "mean_input_tokens_per_query": 28918,
       "per_question_median_s": {
         "D01": 2.34,
         "D02": 2.71,
@@ -526,16 +546,36 @@
         "C07": 2.74,
         "C08": 2.69,
         "C09": 2.43,
-        "C10": 2.74
+        "C10": 2.74,
+        "P11": 3.38,
+        "P12": 2.66,
+        "P13": 2.88,
+        "P14": 3.15,
+        "P15": 3.27,
+        "P16": 2.87,
+        "P17": 3.17,
+        "P18": 3.68,
+        "P19": 2.86,
+        "P20": 2.96,
+        "P21": 3.07,
+        "P22": 2.76,
+        "P23": 3.17,
+        "P24": 2.96,
+        "P25": 3.27,
+        "P26": 3.07,
+        "P27": 2.65,
+        "P28": 3.06,
+        "P29": 3.29,
+        "P30": 2.94
       }
     },
     "wilcoxon": {
-      "n": 50,
-      "w_plus": 744.0,
-      "w_minus": 531.0,
-      "z": 1.028,
-      "p": 0.3038,
-      "r": 0.145,
+      "n": 70,
+      "w_plus": 1542.5,
+      "w_minus": 942.5,
+      "z": 1.756,
+      "p": 0.0791,
+      "r": 0.21,
       "method": "normal approximation"
     }
   }

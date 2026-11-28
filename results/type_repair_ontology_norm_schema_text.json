@@ -1,0 +1,2246 @@
+{
+  "source": "ontology_norm_text",
+  "output": "ontology_norm_schema_text",
+  "repaired": 193,
+  "direction_stated": 165,
+  "by_classes": {
+    "concept \u2013 concept": 188,
+    "method \u2013 method": 3,
+    "method \u2013 theorem": 1,
+    "theorem \u2013 theorem": 1
+  },
+  "repairs": [
+    {
+      "source": "Range of a Transformation",
+      "target": "Linear Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Range of a Transformation"
+      ]
+    },
+    {
+      "source": "Range of a Transformation",
+      "target": "Matrix Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Transformation",
+        "Range of a Transformation"
+      ]
+    },
+    {
+      "source": "Line",
+      "target": "Linear Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Plane",
+      "target": "Linear Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Line Segment",
+      "target": "Linear Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Center of Gravity",
+      "target": "Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Center of Gravity",
+        "Vector"
+      ]
+    },
+    {
+      "source": "System of Linear Equations",
+      "target": "Augmented Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "System of Linear Equations",
+        "Augmented Matrix"
+      ]
+    },
+    {
+      "source": "System of Linear Equations",
+      "target": "Span",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Span",
+        "System of Linear Equations"
+      ]
+    },
+    {
+      "source": "System of Linear Equations",
+      "target": "Interpolating Polynomial",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Interpolating Polynomial",
+        "System of Linear Equations"
+      ]
+    },
+    {
+      "source": "System of Linear Equations",
+      "target": "Elementary Row Operation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "System of Linear Equations",
+        "Elementary Row Operation"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Standard Matrix of a Linear Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Vector Addition",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Vector Addition"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Scalar Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Scalar Multiplication"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Linear Dependence",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Identity Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Standard Basis",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Standard Basis"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Zero Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Zero Vector"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Vector Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Vector Space"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Linear Combination",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Determinant",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Determinant",
+        "Linear Transformation"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Subspace",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Subspace",
+        "Linear Transformation"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Polynomial",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Transformation",
+        "Polynomial"
+      ]
+    },
+    {
+      "source": "Linear Transformation",
+      "target": "Matrix of a Linear Transformation Relative to Bases",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix of a Linear Transformation Relative to Bases",
+        "Linear Transformation"
+      ]
+    },
+    {
+      "source": "Standard Matrix of a Linear Transformation",
+      "target": "Identity Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Standard Matrix of a Linear Transformation",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Standard Matrix of a Linear Transformation",
+      "target": "Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Standard Matrix of a Linear Transformation",
+        "Transformation"
+      ]
+    },
+    {
+      "source": "Standard Matrix of a Linear Transformation",
+      "target": "Matrix Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Standard Matrix of a Linear Transformation",
+        "Matrix Multiplication"
+      ]
+    },
+    {
+      "source": "Matrix Transformation",
+      "target": "Matrix Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Transformation",
+        "Matrix Multiplication"
+      ]
+    },
+    {
+      "source": "Matrix Transformation",
+      "target": "Matrix-vector Product",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Transformation",
+        "Matrix-vector Product"
+      ]
+    },
+    {
+      "source": "Matrix Transformation",
+      "target": "Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Transformation",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix Transformation",
+      "target": "Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Transformation",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Matrix Transformation",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Column Space",
+        "Matrix Transformation"
+      ]
+    },
+    {
+      "source": "Matrix Transformation",
+      "target": "Eigenvector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Transformation",
+        "Eigenvector"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Vector Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Matrix-vector Product",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix-vector Product",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Matrix Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Equation",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Linear Dependence Relation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Dependence Relation",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Scalar Multiple",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Combination",
+        "Scalar Multiple"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Column Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Column Space of a Matrix",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Matrix Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Multiplication",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Row Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Row Space",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Vector Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Combination",
+        "Vector Space"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Free Variable",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Free Variable",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Linear Combination",
+      "target": "Eigenvector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenvector",
+        "Linear Combination"
+      ]
+    },
+    {
+      "source": "Vector Space",
+      "target": "Linear Independence",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Independence",
+        "Vector Space"
+      ]
+    },
+    {
+      "source": "Solution Set",
+      "target": "Parametric Vector Form",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Parametric Vector Form",
+        "Solution Set"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Inverse of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Inverse of a Matrix",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Invertible Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Invertible Matrix",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Row Equivalence",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Row Equivalence",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Matrix Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Standard Basis",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Standard Basis",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Column Space",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Matrix Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Equation",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Eigenvalue",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenvalue",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Identity Matrix",
+      "target": "Characteristic Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Characteristic Equation",
+        "Identity Matrix"
+      ]
+    },
+    {
+      "source": "Augmented Matrix",
+      "target": "Matrix Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Augmented Matrix",
+        "Matrix Equation"
+      ]
+    },
+    {
+      "source": "Augmented Matrix",
+      "target": "Reduced Echelon Form",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Augmented Matrix",
+      "target": "Elementary Row Operation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Augmented Matrix",
+      "target": "Consistent System",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Augmented Matrix",
+      "target": "Echelon Form",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Echelon Form",
+        "Augmented Matrix"
+      ]
+    },
+    {
+      "source": "Augmented Matrix",
+      "target": "Vector Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Augmented Matrix",
+      "target": "Homogeneous Linear System",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Homogeneous Linear System",
+        "Augmented Matrix"
+      ]
+    },
+    {
+      "source": "Span",
+      "target": "Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Span",
+      "target": "Vector Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Span",
+        "Vector Equation"
+      ]
+    },
+    {
+      "source": "Span",
+      "target": "Subspace",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Subspace",
+        "Span"
+      ]
+    },
+    {
+      "source": "Span",
+      "target": "Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Span",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Span",
+      "target": "Kernel of a Linear Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Kernel of a Linear Transformation",
+        "Span"
+      ]
+    },
+    {
+      "source": "Pivot Column",
+      "target": "Linear Independence",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Pivot Column",
+        "Linear Independence"
+      ]
+    },
+    {
+      "source": "Pivot Column",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Pivot Column",
+      "target": "Rank",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Rank",
+        "Pivot Column"
+      ]
+    },
+    {
+      "source": "Pivot Column",
+      "target": "LU Factorization",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "LU Factorization",
+        "Pivot Column"
+      ]
+    },
+    {
+      "source": "Pivot Column",
+      "target": "Invertible Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Invertible Matrix",
+        "Pivot Column"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Scalar Multiple",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Scalar Multiple",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Vector Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Vector Equation",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Sum of Vectors",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Sum of Vectors",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Matrix-vector Product",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix-vector Product",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Matrix Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Equation",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Linear Dependence Relation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Dependence Relation",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Linear Independence",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Independence",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Transformation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Transformation",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Coordinate Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Coordinate Vector",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Matrix Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Multiplication",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Column Space",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Vector",
+      "target": "Row Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Row Space",
+        "Vector"
+      ]
+    },
+    {
+      "source": "Row-vector Rule for Computing Ax",
+      "target": "Row-column Rule for Computing AB",
+      "classes": [
+        "method",
+        "method"
+      ],
+      "direction": [
+        "Row-column Rule for Computing AB",
+        "Row-vector Rule for Computing Ax"
+      ]
+    },
+    {
+      "source": "Vector Equation",
+      "target": "Vector Addition",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Vector Equation",
+        "Vector Addition"
+      ]
+    },
+    {
+      "source": "Vector Equation",
+      "target": "Scalar Multiple",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Vector Equation",
+        "Scalar Multiple"
+      ]
+    },
+    {
+      "source": "Vector Equation",
+      "target": "Coordinate Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Coordinate Vector",
+        "Vector Equation"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Matrix-vector Product",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix",
+      "target": "Elementary Row Operation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix",
+      "target": "Row Equivalence",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Row Equivalence",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Matrix Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Equation",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix",
+      "target": "Transpose of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix",
+      "target": "Matrix Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix",
+      "target": "LU Factorization",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "LU Factorization",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Determinant",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Determinant",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Linear Dependence Relation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Dependence Relation",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Eigenvector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenvector",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Difference Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Difference Equation",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Matrix",
+      "target": "Characteristic Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Characteristic Equation",
+        "Matrix"
+      ]
+    },
+    {
+      "source": "Linear Independence",
+      "target": "Determinant",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Linear Independence",
+        "Determinant"
+      ]
+    },
+    {
+      "source": "Linear Independence",
+      "target": "Coordinate Mapping",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Coordinate Mapping",
+        "Linear Independence"
+      ]
+    },
+    {
+      "source": "Linear Independence",
+      "target": "Eigenvector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Scalar Multiple",
+      "target": "Partitioned Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Scalar Multiple",
+      "target": "Eigenvalue",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenvalue",
+        "Scalar Multiple"
+      ]
+    },
+    {
+      "source": "Nontrivial Solution",
+      "target": "Eigenvector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenvector",
+        "Nontrivial Solution"
+      ]
+    },
+    {
+      "source": "Row Reduction Algorithm",
+      "target": "Algorithm for Finding the Inverse of a Matrix",
+      "classes": [
+        "method",
+        "method"
+      ],
+      "direction": [
+        "Algorithm for Finding the Inverse of a Matrix",
+        "Row Reduction Algorithm"
+      ]
+    },
+    {
+      "source": "Row Reduction Algorithm",
+      "target": "LU Factorization Algorithm",
+      "classes": [
+        "method",
+        "method"
+      ],
+      "direction": [
+        "LU Factorization Algorithm",
+        "Row Reduction Algorithm"
+      ]
+    },
+    {
+      "source": "Free Variable",
+      "target": "Parametric Vector Form",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Parametric Vector Form",
+        "Free Variable"
+      ]
+    },
+    {
+      "source": "Free Variable",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Free Variable"
+      ]
+    },
+    {
+      "source": "Matrix-vector Product",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix Equation",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Equation",
+        "Column Space"
+      ]
+    },
+    {
+      "source": "Matrix Equation",
+      "target": "Trivial Solution",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix Equation",
+      "target": "Matrix Multiplication",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Equation",
+        "Matrix Multiplication"
+      ]
+    },
+    {
+      "source": "Matrix Equation",
+      "target": "Inverse of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix Equation",
+      "target": "LU Factorization",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Matrix Equation",
+      "target": "Invertible Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Equation",
+        "Invertible Matrix"
+      ]
+    },
+    {
+      "source": "Matrix Equation",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Matrix Equation"
+      ]
+    },
+    {
+      "source": "Elementary Row Operation",
+      "target": "Echelon Form",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Echelon Form",
+        "Elementary Row Operation"
+      ]
+    },
+    {
+      "source": "Row Equivalence",
+      "target": "Homogeneous Linear System",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Row Equivalence",
+        "Homogeneous Linear System"
+      ]
+    },
+    {
+      "source": "Row Equivalence",
+      "target": "Invertible Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Invertible Matrix",
+        "Row Equivalence"
+      ]
+    },
+    {
+      "source": "Row Equivalence",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Row Equivalence"
+      ]
+    },
+    {
+      "source": "Row Equivalence",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Column Space",
+        "Row Equivalence"
+      ]
+    },
+    {
+      "source": "One-to-one Mapping",
+      "target": "Coordinate Mapping",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Coordinate Mapping",
+        "One-to-one Mapping"
+      ]
+    },
+    {
+      "source": "Invertible Matrix Theorem",
+      "target": "Algorithm for Finding the Inverse of a Matrix",
+      "classes": [
+        "theorem",
+        "method"
+      ],
+      "direction": [
+        "Algorithm for Finding the Inverse of a Matrix",
+        "Invertible Matrix Theorem"
+      ]
+    },
+    {
+      "source": "Invertible Matrix Theorem",
+      "target": "Rank Theorem",
+      "classes": [
+        "theorem",
+        "theorem"
+      ],
+      "direction": [
+        "Invertible Matrix Theorem",
+        "Rank Theorem"
+      ]
+    },
+    {
+      "source": "Coefficient Matrix",
+      "target": "LU Factorization",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "LU Factorization",
+        "Coefficient Matrix"
+      ]
+    },
+    {
+      "source": "Reduced Echelon Form",
+      "target": "Invertible Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Invertible Matrix",
+        "Reduced Echelon Form"
+      ]
+    },
+    {
+      "source": "Matrix Multiplication",
+      "target": "Partitioned Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Multiplication",
+        "Partitioned Matrix"
+      ]
+    },
+    {
+      "source": "Matrix Multiplication",
+      "target": "Inverse of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Multiplication",
+        "Inverse of a Matrix"
+      ]
+    },
+    {
+      "source": "Matrix Multiplication",
+      "target": "Transfer Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Multiplication",
+        "Transfer Matrix"
+      ]
+    },
+    {
+      "source": "Matrix Multiplication",
+      "target": "Elementary Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix Multiplication",
+        "Elementary Matrix"
+      ]
+    },
+    {
+      "source": "Matrix Multiplication",
+      "target": "Matrix of a Linear Transformation Relative to Bases",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix of a Linear Transformation Relative to Bases",
+        "Matrix Multiplication"
+      ]
+    },
+    {
+      "source": "Matrix Multiplication",
+      "target": "Similar Matrices",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Similar Matrices",
+        "Matrix Multiplication"
+      ]
+    },
+    {
+      "source": "Standard Basis",
+      "target": "Coordinate Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Standard Basis",
+        "Coordinate Vector"
+      ]
+    },
+    {
+      "source": "Standard Basis",
+      "target": "Change-of-coordinates Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Change-of-coordinates Matrix",
+        "Standard Basis"
+      ]
+    },
+    {
+      "source": "Echelon Form",
+      "target": "Column Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Column Space",
+        "Echelon Form"
+      ]
+    },
+    {
+      "source": "Echelon Form",
+      "target": "Determinant",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Determinant",
+        "Echelon Form"
+      ]
+    },
+    {
+      "source": "Echelon Form",
+      "target": "Rank",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Rank",
+        "Echelon Form"
+      ]
+    },
+    {
+      "source": "Column Space",
+      "target": "Zero Vector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Column Space",
+        "Zero Vector"
+      ]
+    },
+    {
+      "source": "Column Space",
+      "target": "Singular Value Decomposition",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Singular Value Decomposition",
+        "Column Space"
+      ]
+    },
+    {
+      "source": "Square Matrix",
+      "target": "Characteristic Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Characteristic Equation",
+        "Square Matrix"
+      ]
+    },
+    {
+      "source": "Homogeneous Linear System",
+      "target": "Eigenspace",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenspace",
+        "Homogeneous Linear System"
+      ]
+    },
+    {
+      "source": "Parametric Vector Form",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Parametric Vector Form"
+      ]
+    },
+    {
+      "source": "Determinant",
+      "target": "Invertible Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Determinant",
+      "target": "Inverse of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Inverse of a Matrix",
+        "Determinant"
+      ]
+    },
+    {
+      "source": "Determinant",
+      "target": "Elementary Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Elementary Matrix",
+        "Determinant"
+      ]
+    },
+    {
+      "source": "Determinant",
+      "target": "Characteristic Polynomial",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Characteristic Polynomial",
+        "Determinant"
+      ]
+    },
+    {
+      "source": "Determinant",
+      "target": "Triangular Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Triangular Matrix",
+        "Determinant"
+      ]
+    },
+    {
+      "source": "Determinant",
+      "target": "Characteristic Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Characteristic Equation",
+        "Determinant"
+      ]
+    },
+    {
+      "source": "Lower Triangular Matrix",
+      "target": "LU Factorization",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "LU Factorization",
+        "Lower Triangular Matrix"
+      ]
+    },
+    {
+      "source": "Lower Triangular Matrix",
+      "target": "Partitioned Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Lower Triangular Matrix",
+        "Partitioned Matrix"
+      ]
+    },
+    {
+      "source": "LU Factorization",
+      "target": "Upper Triangular Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "LU Factorization",
+        "Upper Triangular Matrix"
+      ]
+    },
+    {
+      "source": "Invertible Matrix",
+      "target": "Basis",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Basis",
+        "Invertible Matrix"
+      ]
+    },
+    {
+      "source": "Invertible Matrix",
+      "target": "Elementary Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Invertible Matrix",
+        "Elementary Matrix"
+      ]
+    },
+    {
+      "source": "Invertible Matrix",
+      "target": "Diagonalizable Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Diagonalizable Matrix",
+        "Invertible Matrix"
+      ]
+    },
+    {
+      "source": "Invertible Matrix",
+      "target": "Similar Matrices",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Similar Matrices",
+        "Invertible Matrix"
+      ]
+    },
+    {
+      "source": "Inverse of a Matrix",
+      "target": "Adjugate",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Inverse of a Matrix",
+        "Adjugate"
+      ]
+    },
+    {
+      "source": "Inverse of a Matrix",
+      "target": "Similar Matrices",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Similar Matrices",
+        "Inverse of a Matrix"
+      ]
+    },
+    {
+      "source": "Sum of Matrices",
+      "target": "Partitioned Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Eigenvalue",
+      "target": "Diagonalizable Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Diagonalizable Matrix",
+        "Eigenvalue"
+      ]
+    },
+    {
+      "source": "Eigenvalue",
+      "target": "Characteristic Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": null
+    },
+    {
+      "source": "Eigenvalue",
+      "target": "Characteristic Polynomial",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Characteristic Polynomial",
+        "Eigenvalue"
+      ]
+    },
+    {
+      "source": "Eigenvalue",
+      "target": "Diagonal Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Diagonal Matrix",
+        "Eigenvalue"
+      ]
+    },
+    {
+      "source": "Basis",
+      "target": "Null Space of a Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Basis"
+      ]
+    },
+    {
+      "source": "Basis",
+      "target": "Eigenvector",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Basis",
+        "Eigenvector"
+      ]
+    },
+    {
+      "source": "Basis",
+      "target": "Eigenspace",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenspace",
+        "Basis"
+      ]
+    },
+    {
+      "source": "Upper Triangular Matrix",
+      "target": "QR Factorization",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "QR Factorization",
+        "Upper Triangular Matrix"
+      ]
+    },
+    {
+      "source": "Diagonal Matrix",
+      "target": "Singular Value Decomposition",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Singular Value Decomposition",
+        "Diagonal Matrix"
+      ]
+    },
+    {
+      "source": "Diagonal Matrix",
+      "target": "Diagonalizable Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Diagonalizable Matrix",
+        "Diagonal Matrix"
+      ]
+    },
+    {
+      "source": "Null Space of a Matrix",
+      "target": "Dimension",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Null Space of a Matrix",
+        "Dimension"
+      ]
+    },
+    {
+      "source": "Null Space of a Matrix",
+      "target": "Singular Value Decomposition",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Singular Value Decomposition",
+        "Null Space of a Matrix"
+      ]
+    },
+    {
+      "source": "Matrix Factorization",
+      "target": "Schur Complement",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Schur Complement",
+        "Matrix Factorization"
+      ]
+    },
+    {
+      "source": "Singular Value Decomposition",
+      "target": "Rank",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Singular Value Decomposition",
+        "Rank"
+      ]
+    },
+    {
+      "source": "Singular Value Decomposition",
+      "target": "Row Space",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Singular Value Decomposition",
+        "Row Space"
+      ]
+    },
+    {
+      "source": "Coordinate Vector",
+      "target": "Coordinate Mapping",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Coordinate Mapping",
+        "Coordinate Vector"
+      ]
+    },
+    {
+      "source": "Coordinate Vector",
+      "target": "Polynomial",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Coordinate Vector",
+        "Polynomial"
+      ]
+    },
+    {
+      "source": "Coordinate Vector",
+      "target": "Change-of-coordinates Matrix From B to C",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Change-of-coordinates Matrix From B to C",
+        "Coordinate Vector"
+      ]
+    },
+    {
+      "source": "Coordinate Vector",
+      "target": "Change-of-coordinates Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Change-of-coordinates Matrix",
+        "Coordinate Vector"
+      ]
+    },
+    {
+      "source": "Coordinate Vector",
+      "target": "Matrix of a Linear Transformation Relative to Bases",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix of a Linear Transformation Relative to Bases",
+        "Coordinate Vector"
+      ]
+    },
+    {
+      "source": "Dimension",
+      "target": "Isomorphism",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Isomorphism",
+        "Dimension"
+      ]
+    },
+    {
+      "source": "Adjugate",
+      "target": "Cofactor",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Adjugate",
+        "Cofactor"
+      ]
+    },
+    {
+      "source": "Algebraic Multiplicity",
+      "target": "Characteristic Equation",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Algebraic Multiplicity",
+        "Characteristic Equation"
+      ]
+    },
+    {
+      "source": "Algebraic Multiplicity",
+      "target": "Characteristic Polynomial",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Algebraic Multiplicity",
+        "Characteristic Polynomial"
+      ]
+    },
+    {
+      "source": "Identity Transformation",
+      "target": "Matrix of a Linear Transformation Relative to Bases",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Matrix of a Linear Transformation Relative to Bases",
+        "Identity Transformation"
+      ]
+    },
+    {
+      "source": "Eigenvector",
+      "target": "Diagonalizable Matrix",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Diagonalizable Matrix",
+        "Eigenvector"
+      ]
+    },
+    {
+      "source": "Eigenvector",
+      "target": "Eigenspace",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Eigenspace",
+        "Eigenvector"
+      ]
+    },
+    {
+      "source": "Similar Matrices",
+      "target": "Trace",
+      "classes": [
+        "concept",
+        "concept"
+      ],
+      "direction": [
+        "Similar Matrices",
+        "Trace"
+      ]
+    }
+  ]
+}
