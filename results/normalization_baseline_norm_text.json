@@ -1,0 +1,489 @@
+{
+  "source": "baseline_text",
+  "output": "baseline_norm_text",
+  "merges": [
+    {
+      "target": "Linear Transformation",
+      "sources": [
+        "Linear Transformations"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Standard Matrix of a Linear Transformation",
+      "sources": [
+        "Standard Matrix"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Vector Equation",
+      "sources": [
+        "Vector Equations"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "System of Linear Equations",
+      "sources": [
+        "Linear System",
+        "Systems of Linear Equations"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Existence and Uniqueness Theorem",
+      "sources": [
+        "Existence And Uniqueness Theorem"
+      ],
+      "entity_type": "theorem"
+    },
+    {
+      "target": "Free Variable",
+      "sources": [
+        "Free Variables"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Echelon Form",
+      "sources": [
+        "Echelon Matrix"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Pivot Column",
+      "sources": [
+        "Pivot Columns"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Row Reduction Algorithm",
+      "sources": [
+        "Row Reduction"
+      ],
+      "entity_type": "method"
+    },
+    {
+      "target": "Elementary Row Operation",
+      "sources": [
+        "Elementary Row Operations"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Homogeneous Linear System",
+      "sources": [
+        "Homogeneous System"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Basic Variable",
+      "sources": [
+        "Basic Variables"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Linear Equation",
+      "sources": [
+        "Linear Equations"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Vector",
+      "sources": [
+        "Column Vector",
+        "Vectors"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Matrix",
+      "sources": [
+        "Matrices"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Linear Combination",
+      "sources": [
+        "Linear Combinations"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Linear Independence",
+      "sources": [
+        "Linearly Independent Set"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Linear Dependence",
+      "sources": [
+        "Linearly Dependent Set"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Pivot Position",
+      "sources": [
+        "Pivot Positions"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Vector Space",
+      "sources": [
+        "Vector Spaces"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Range of a Transformation",
+      "sources": [
+        "Range"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Row-vector Rule for Computing Ax",
+      "sources": [
+        "Row-Vector Rule for Computing Ax"
+      ],
+      "entity_type": "method"
+    },
+    {
+      "target": "Eigenvalue",
+      "sources": [
+        "Eigenvalues"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Invertible Matrix",
+      "sources": [
+        "Nonsingular Matrix"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Matrix Factorization",
+      "sources": [
+        "Matrix Factorizations"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Determinant",
+      "sources": [
+        "Determinants"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Subspace",
+      "sources": [
+        "Subspaces"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Null Space of a Matrix",
+      "sources": [
+        "Null Space"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Inverse of a Matrix",
+      "sources": [
+        "Matrix Inverse"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Column-row Expansion of AB",
+      "sources": [
+        "Column-Row Expansion of AB"
+      ],
+      "entity_type": "theorem"
+    },
+    {
+      "target": "Change-of-coordinates Matrix",
+      "sources": [
+        "Change-Of-Coordinates Matrix",
+        "Change-of-Coordinates Matrix"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Finite-dimensional Vector Space",
+      "sources": [
+        "Finite-Dimensional"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Kernel of a Linear Transformation",
+      "sources": [
+        "Kernel"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Eigenvector",
+      "sources": [
+        "Eigenvectors"
+      ],
+      "entity_type": "concept"
+    },
+    {
+      "target": "Similar Matrices",
+      "sources": [
+        "Similarity"
+      ],
+      "entity_type": "concept"
+    }
+  ],
+  "retypes": [
+    {
+      "entity": "Identity Matrix",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "Span",
+      "from": "method",
+      "to": "concept"
+    },
+    {
+      "entity": "Augmented Matrix",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "Parametric Vector Form",
+      "from": "method",
+      "to": "concept"
+    },
+    {
+      "entity": "Solution Set",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "Coefficient Matrix",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "Zero Matrix",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "Elementary Matrix",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "LU Factorization",
+      "from": "method",
+      "to": "concept"
+    },
+    {
+      "entity": "Matrix Multiplication",
+      "from": "method",
+      "to": "concept"
+    },
+    {
+      "entity": "Coordinate Vector",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "Invertible Matrix Theorem",
+      "from": "concept",
+      "to": "theorem"
+    },
+    {
+      "entity": "Lower Triangular Matrix",
+      "from": "data",
+      "to": "concept"
+    },
+    {
+      "entity": "Rank Theorem",
+      "from": "concept",
+      "to": "theorem"
+    },
+    {
+      "entity": "Basis Theorem",
+      "from": "concept",
+      "to": "theorem"
+    },
+    {
+      "entity": "Cramer's Rule",
+      "from": "method",
+      "to": "theorem"
+    },
+    {
+      "entity": "Coordinate Mapping",
+      "from": "method",
+      "to": "concept"
+    },
+    {
+      "entity": "Spanning Set Theorem",
+      "from": "method",
+      "to": "theorem"
+    },
+    {
+      "entity": "Unique Representation Theorem",
+      "from": "concept",
+      "to": "theorem"
+    },
+    {
+      "entity": "Diagonalization Theorem",
+      "from": "method",
+      "to": "theorem"
+    }
+  ],
+  "deletions": [
+    "Example 1",
+    "Example 1 Matrix A",
+    "Example 1(c)",
+    "Example 1(d)",
+    "Example 10",
+    "Example 11",
+    "Example 12",
+    "Example 2",
+    "Example 2 Matrix A",
+    "Example 3",
+    "Example 3 Matrix A",
+    "Example 4",
+    "Example 4x4 Matrix",
+    "Example 5",
+    "Example 6",
+    "Example 7",
+    "Example 8",
+    "Example 9",
+    "Exercise 1",
+    "Exercise 10",
+    "Exercise 11",
+    "Exercise 13",
+    "Exercise 14",
+    "Exercise 17",
+    "Exercise 18",
+    "Exercise 19",
+    "Exercise 2",
+    "Exercise 22",
+    "Exercise 23",
+    "Exercise 24",
+    "Exercise 25",
+    "Exercise 26",
+    "Exercise 27",
+    "Exercise 28",
+    "Exercise 29",
+    "Exercise 3",
+    "Exercise 3-6",
+    "Exercise 30",
+    "Exercise 31",
+    "Exercise 32",
+    "Exercise 33",
+    "Exercise 34",
+    "Exercise 35",
+    "Exercise 36",
+    "Exercise 37",
+    "Exercise 38",
+    "Exercise 38 In Section 4.3",
+    "Exercise 39",
+    "Exercise 4",
+    "Exercise 40",
+    "Exercise 42",
+    "Exercise 43",
+    "Exercise 5",
+    "Exercise 6",
+    "Exercise 7",
+    "Exercise 8",
+    "Exercise 9",
+    "Figure 1",
+    "Figure 10",
+    "Figure 11",
+    "Figure 2",
+    "Figure 3",
+    "Figure 4",
+    "Figure 5",
+    "Figure 6",
+    "Figure 7",
+    "Figure 8",
+    "Figure 9",
+    "Section 1.1",
+    "Section 1.10",
+    "Section 1.2",
+    "Section 1.3",
+    "Section 1.4",
+    "Section 1.5",
+    "Section 1.7",
+    "Section 1.8",
+    "Section 1.9",
+    "Section 2.1",
+    "Section 2.2",
+    "Section 2.3",
+    "Section 2.4",
+    "Section 2.7",
+    "Section 3.1",
+    "Section 3.2",
+    "Section 3.3",
+    "Section 4.1",
+    "Section 4.2",
+    "Section 4.3",
+    "Section 4.3 Exercises",
+    "Section 4.4",
+    "Section 4.5",
+    "Section 4.6",
+    "Section 4.7",
+    "Section 4.8",
+    "Section 4.9",
+    "Section 5.1",
+    "Section 5.2",
+    "Section 5.4",
+    "Section 5.4 Eigenvectors And Linear Transformations",
+    "Section 5.5",
+    "Section 5.6",
+    "Section 6.8",
+    "Section 7.4",
+    "Table 1",
+    "Table 2",
+    "Table 3",
+    "Table 3 Shears",
+    "Table 4",
+    "Table 4 Projections",
+    "Theorem 1",
+    "Theorem 10",
+    "Theorem 11",
+    "Theorem 12",
+    "Theorem 13",
+    "Theorem 15",
+    "Theorem 18",
+    "Theorem 2",
+    "Theorem 2(d)",
+    "Theorem 3",
+    "Theorem 3(c)",
+    "Theorem 3(d)",
+    "Theorem 4",
+    "Theorem 4 in Section 1.4",
+    "Theorem 5",
+    "Theorem 5(a)",
+    "Theorem 6",
+    "Theorem 6(b)",
+    "Theorem 7",
+    "Theorem 7 B",
+    "Theorem 8",
+    "Theorem 9"
+  ]
+}
